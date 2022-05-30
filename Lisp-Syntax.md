@@ -28,7 +28,7 @@
 (define area-of-circle 
    (lambda (r) (* pi (sqr r))))
 
-(area-of-cirle 10.0)
+(area-of-circle 10.0)
 
 (define is-even 
    (lambda (x) (= 0 (% x 2))))
