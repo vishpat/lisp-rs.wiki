@@ -13,6 +13,8 @@
 ```Scheme
 (if (> x 10) 1 2)
 (if (!= x y) (sqr x) (cube y))
+(if #t 3 4)
+(if #f (sqr 3) (cube 4))
 ```
 
 ## Lambda Expression
