@@ -7,6 +7,18 @@
 (define area (lambda (r) (* pi (sqr r))))
 (area r)
 ```
+## Adder
+
+```Scheme
+(define add-n 
+   (lambda (n) 
+      (lambda (a) (+ n a))))
+
+(define add-5 (add-n 5))
+
+(add-5 10)
+```
+
 ## Fibonacci numbers using tail recursion
 ```Scheme
 (define fib
