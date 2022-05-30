@@ -51,11 +51,11 @@
 ## Functional constructs
 
 ```Scheme
-(map sqr (list 1 2 3 4 5))
+(map (lambda (x) (* x x)) (list 1 2 3 4 5))
 
-(filter is-even (list 1 2 3 4))
+(filter (lambda (x) (= 0 (% x 2))) (list 1 2 3 4 5))
 
-(reduce sum (list 1 2 3 4))
+(reduce (lambda (x y) (+ x y)) (list 1 2 3 4 5))
 ```
 
 
