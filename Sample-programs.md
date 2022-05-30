@@ -7,6 +7,21 @@
 (define area (lambda (r) (* pi (sqr r))))
 (area r)
 ```
+
+## Max of 3
+
+```Scheme
+(define my-max3 
+   (lambda  (x y z)
+     (if (& (> x y) (> x z))
+       x
+       (if (> y z) 
+            y
+            z))))
+
+(my-max3 1 8 3)  
+```
+
 ## Adder
 
 ```Scheme
