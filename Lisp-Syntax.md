@@ -37,6 +37,17 @@
 
 ```
 
+## Closures
+
+```Scheme
+(define add-n 
+   (lambda (n) 
+      (lambda (a) (+ n a))))
+
+(define add-5 (add-n 5))
+(add-5 10)
+```
+
 ## Functional constructs
 
 ```Scheme
