@@ -5,6 +5,7 @@
 (define x 1)
 (define y 1.0)
 (define city "Chapel Hill")
+(define cities (list "Raleigh" "Durham" "Chapel Hill"))
 ```
 
 ## If Expression
@@ -17,6 +18,10 @@
 ## Lambda Expression
 
 ```Scheme
+(define sum (lambda (x y) (+ x y)))
+
+(sum 10 20.0)
+
 (define sqr (lambda (x) (* x x)))
 (sqr 20)
 
@@ -24,6 +29,25 @@
    (lambda (r) (* pi (sqr r))))
 
 (area-of-cirle 10.0)
+
+(define is-even 
+   (lambda (x) (= 0 (% x 2))))
+
+(is-even 10)
+
 ```
+
+## Functional constructs
+
+```Scheme
+(map sqr (list 1 2 3 4 5))
+
+(filter is-even (list 1 2 3 4))
+
+(reduce sum (list 1 2 3 4))
+```
+
+
+
 
 
