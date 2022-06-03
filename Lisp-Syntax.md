@@ -9,7 +9,7 @@
 ```
 
 ## Begin
-```
+```Scheme
 (begin
    (define (double value) 
       (* 2 value))
@@ -32,11 +32,13 @@
 ## Lambda Expression
 
 ```Scheme
-(define sum (lambda (x y) (+ x y)))
+(define sum 
+   (lambda (x y) (+ x y)))
 
 (sum 10 20.0)
 
-(define sqr (lambda (x) (* x x)))
+(define sqr 
+   (lambda (x) (* x x)))
 (sqr 20)
 
 (define area-of-circle 
@@ -49,6 +51,14 @@
 
 (is-even 10)
 
+```
+
+## Functions
+
+```
+(define pi 3.14)
+(define (area-of-circle r) 
+          (* pi (* r r)))
 ```
 
 ## Closures
