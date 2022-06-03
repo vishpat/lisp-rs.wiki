@@ -1,11 +1,10 @@
 ## Area of a Circle
 
 ```Scheme
-(define pi 314)
-(define r 10)
-(define sqr (lambda (r) (* r r)))
-(define area (lambda (r) (* pi (sqr r))))
-(area r)
+(define pi 3.14)
+(define (area-of-circle r) 
+          (* pi (* r r)))
+(area-of-circle 10)
 ```
 
 ## Max of 3
@@ -55,4 +54,17 @@
                         
 (fact 10 1)
 ```
+
+## Function Application
+```Scheme
+(begin
+  (define (double value) 
+                (* 2 value))
+  (define (apply-twice fn value) 
+                (fn (fn value)))
+        
+   (apply-twice double 5)
+)
+```
+
 
