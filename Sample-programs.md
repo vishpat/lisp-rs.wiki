@@ -21,6 +21,18 @@
 (my-max3 1 8 3)  
 ```
 
+## Sum of first N integers
+
+```Scheme
+(begin
+  (define sum-n 
+      (lambda (n a) 
+         (if (= n 0) a 
+            (sum-n (- n 1) (+ n a)))))
+(sum-n 50000 0)
+)
+```
+
 ## Adder
 
 ```Scheme
