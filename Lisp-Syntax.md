@@ -8,6 +8,18 @@
 (define cities (list "Raleigh" "Durham" "Chapel Hill"))
 ```
 
+## Begin
+```
+(begin
+   (define (double value) 
+      (* 2 value))
+   (define (apply-twice fn value) 
+      (fn (fn value)))
+        
+   (apply-twice double 5)
+)
+```
+
 ## If Expression
 
 ```Scheme
