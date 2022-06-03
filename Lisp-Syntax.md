@@ -8,6 +8,15 @@
 (define cities (list "Raleigh" "Durham" "Chapel Hill"))
 ```
 
+## Let
+```Scheme
+(let ((x 2) (y 3))
+       (let ((x 7)
+          (z (+ x y)))
+            (* z x))) 
+```
+
+
 ## Begin
 ```Scheme
 (begin
@@ -55,7 +64,7 @@
 
 ## Functions
 
-```
+```Scheme
 (define pi 3.14)
 (define (area-of-circle r) 
           (* pi (* r r)))
