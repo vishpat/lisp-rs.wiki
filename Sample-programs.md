@@ -83,4 +83,44 @@ Please refer to the test cases in [eval.rs](https://github.com/vishpat/lisp-rs/b
 )
 ```
 
+## Map
+
+```Scheme
+ (begin
+            (define (map f l)
+                (if (null? l) 
+                    (list) 
+                    (cons (f (car l)) (map f (cdr l)))))
+            (map (lambda (x) (* x x)) (list 1 2 3 4 5))
+        )
+```
+
+## Filter
+
+```Scheme
+  (begin
+            (define (filter f l)
+                (if (null? l) 
+                    (list) 
+                    (if (f (car l)) 
+                        (cons (car l) (filter f (cdr l))) 
+                        (filter f (cdr l)))))
+            (filter (lambda (x) (> x 2)) (list 1 2 3 4 5))
+        )
+```
+
+## Reduce
+
+```Scheme
+(begin
+            (define (reduce f l)
+                (if (null? l) 
+                    (list) 
+                    (if (null? (cdr l)) 
+                        (car l) 
+                        (f (car l) (reduce f (cdr l))))))
+            (reduce (lambda (x y) (+ x y)) (list 1 2 3 4 5))
+        )
+```
+
 
