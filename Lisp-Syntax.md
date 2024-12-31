@@ -81,15 +81,6 @@
 (add-5 10)
 ```
 
-## Functional constructs
-
-```Scheme
-(map (lambda (x) (* x x)) (list 1 2 3 4 5))
-
-(filter (lambda (x) (= 0 (% x 2))) (list 1 2 3 4 5))
-
-(reduce (lambda (x y) (+ x y)) (list 1 2 3 4 5))
-```
 
 
 
