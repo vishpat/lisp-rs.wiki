@@ -1,3 +1,7 @@
+## Note
+
+Please refer to the test cases in [eval.rs](https://github.com/vishpat/lisp-rs/blob/main/src/eval.rs)
+
 ## Area of a Circle
 
 ```Scheme
